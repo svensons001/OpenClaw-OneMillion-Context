@@ -1,0 +1,36 @@
+{
+  "ollama-cloud": {
+    "baseUrl": "https://ollama.com",
+    "api": "ollama",
+    "apiKey": "${OLLAMA_API_KEY}",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (Ollama Cloud)",
+        "api": "ollama",
+        "reasoning": true,
+        "input": ["text", "image"],
+        "contextWindow": 1000000,
+        "contextTokens": 1000000,
+        "maxTokens": 8192,
+        "compat": {
+          "supportsUsageInStreaming": true,
+          "supportsTools": true
+        }
+      },
+      {
+        "id": "minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash (Ollama Cloud)",
+        "api": "ollama",
+        "reasoning": true,
+        "input": ["text", "image"],
+        "contextWindow": 976000,
+        "contextTokens": 976000,
+        "maxTokens": 8192,
+        "compat": {
+          "supportsTools": true
+        }
+      }
+    ]
+  }
+}

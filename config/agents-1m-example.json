@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama-cloud/deepseek-v4.1-flash",
+        "fallbacks": ["ollama-cloud/minimax-m3.1-flash"]
+      },
+      "subagents": {
+        "model": "ollama-cloud/deepseek-v4.1-flash",
+        "thinking": "low",
+        "maxConcurrent": 8
+      },
+      "utilityModel": {
+        "primary": "ollama-cloud/deepseek-v4.1-flash",
+        "fallbacks": ["ollama-cloud/minimax-m3.1-flash"]
+      }
+    },
+    "entries": {
+      "main": {
+        "model": {
+          "primary": "ollama-cloud/deepseek-v4.1-flash",
+          "fallbacks": ["ollama-cloud/minimax-m3.1-flash"]
+        },
+        "utilityModel": {
+          "primary": "ollama-cloud/minimax-m3.1-flash",
+          "fallbacks": ["ollama-cloud/deepseek-v4.1-flash"]
+        }
+      },
+      "fast": {
+        "model": {
+          "primary": "ollama-cloud/minimax-m3.1-flash"
+        }
+      }
+    }
+  }
+}
