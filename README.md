@@ -159,6 +159,10 @@ may drift with provider updates. The provider code under `plugin/` is bundled so
 reference; it is not built, tested or patched here. If something behaves differently on your machine,
 trust your instance, not this README.
 
+> **Third-party code:** the provider sources in `plugin/` are a verbatim copy of the bundled
+> `@openclaw/ollama-provider` and remain under their upstream MIT license and copyright. The
+> repository `LICENSE` covers the kit around them (configs, scripts, docs).
+
 ## License and attribution
 
 MIT License - Copyright (c) 2026 Sven Hotzkow
