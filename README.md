@@ -161,7 +161,7 @@ trust your instance, not this README.
 
 ## License and attribution
 
-MIT — Copyright (c) 2026 Sven Hotzkow, see [`LICENSE`](LICENSE).
+MIT License - Copyright (c) 2026 Sven Hotzkow
 
 Based on the OpenClaw ollama-provider package (MIT). Provider code in `plugin/` is a verbatim copy of
 the bundled plugin; third-party names and marks remain their owners' property.
